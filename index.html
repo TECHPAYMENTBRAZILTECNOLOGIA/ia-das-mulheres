@@ -1,41 +1,36 @@
 <!DOCTYPE html>
-<html lang="pt-BR" translate="no">
-  <head>
-    <meta name="google" content="notranslate" />
-    <meta charset="utf-8" />
-    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, shrink-to-fit=no" />
-    <title>IA das Mulheres</title>
-    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
-    <style id="expo-reset">
-      /* These styles make the body full-height */
-      html,
-      body {
-        height: 100%;
-      }
-      /* These styles disable body scrolling if you are using <ScrollView> */
-      body {
-        overflow: hidden;
-      }
-      /* These styles make the root element full-height */
-      #root {
-        display: flex;
-        height: 100%;
-        flex: 1;
-      }
-    </style>
-  <meta name="theme-color" content="#5C4A8A">
-<meta name="description" content="Inteligência que acolhe. Apoio para gravidez, violência e momentos difíceis. Sigiloso, confidencial, 24 horas.">
-<link rel="icon" href="/favicon.ico"/><link rel="apple-touch-icon" href="/apple-touch-icon.png"/><meta name="apple-mobile-web-app-title" content="IA das Mulheres">
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google" content="notranslate">
+<title>IA das Mulheres</title>
+<meta name="description" content="IA das Mulheres">
+<meta property="og:title" content="IA das Mulheres">
+<meta property="og:image" content="https://iadasmulheres.com.br/marca-ia-das-mulheres.png">
+<link rel="icon" href="/favicon.ico">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    background: #5c4a8a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100dvh;
+    padding: 24px;
+  }
+  img.marca {
+    display: block;
+    width: min(88vw, 920px);
+    height: auto;
+  }
+  @media (max-width: 600px) {
+    img.marca { width: 92vw; }
+  }
+</style>
 </head>
-
-  <body>
-    <!-- Use static rendering with Expo Router to support running without JavaScript. -->
-    <noscript>
-      You need to enable JavaScript to run this app.
-    </noscript>
-    <!-- The root element for your Expo app. -->
-    <div id="root"></div>
-  <script src="/_expo/static/js/web/entry-d986926d6e13a1b7497e0ac7b459effe.js" defer></script>
+<body>
+  <img class="marca" src="/marca-ia-das-mulheres.png" alt="IA das Mulheres">
 </body>
 </html>
